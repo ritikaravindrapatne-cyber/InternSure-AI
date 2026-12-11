@@ -18,7 +18,7 @@ form.addEventListener("submit", async (event) => {
   resultBox.innerHTML = "<p>LangGraph is running the company verification workflow...</p>";
 
   try {
-    const response = await fetch("http://127.0.0.1:5000/analyze", {
+   const response = await fetch("https://internsure-ai-7mvp.onrender.com/analyze", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload)
